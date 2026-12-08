@@ -567,6 +567,7 @@
 - [PropStory](https://propstory.com/) - Indian real estate content platform reviewing and curating property listings for buyers.
 - [makaan.com](https://www.makaan.com/) - Indian property portal connecting buyers with owners, agents, and builders.
 - [Engawa](https://engawahomes.com) - English-language property portal for foreign buyers in Japan, aggregating akiya, kominka, condo, land, and new-build listings on a map with hazard and transit data.
+- [doortodoor](https://doortodoor.ltd/en) - Israeli property search that aggregates rent and sale listings from the major portals and broker sites, with an AI assistant, price history and an English interface.
 
 ### Analytics Platforms
 
